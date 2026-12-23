@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TSM Tools · Ferramentas de corte e engenharia de aplicação</title>
+<link rel="icon" href="assets/tsmtools-cor.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="assets/three.js"></script>
+<script defer src="fresa.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<header>
+<a href="#inicio"><img src="assets/tsmtools-cor.svg" alt="TSM Tools"></a>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
+<nav id="links"><a href="#inicio">Início</a><a href="#fabricacao">A fresa</a><a href="#servicos">Serviços</a><a href="#quem-somos">Quem somos</a><a href="#qualidade">Qualidade</a><a href="#grupo">Grupo</a><a href="#contato">Contato</a></nav>
+<a href="#grupo"><img src="assets/grupo-cor.svg" alt="Grupo Tool Services"></a>
+</header>
+<main>
+<section id="inicio">
+<div class="copy">
+<small>TSM TOOLS　 /　 FRESAMENTO</small>
+<div id="story" aria-live="polite"></div>
+<button class="primary" id="next"></button> <a class="more" href="#servicos">Nossos serviços ↓</a>
+</div>
+<div class="viewport">
+<div class="dial" aria-hidden="true"></div>
+<div id="scene"><img src="assets/tsm-fabricacao-ferramentas.webp" alt="Fabricação de ferramentas da TSM"></div>
+<div class="label"><small id="tag">FRESA DE TOPO</small><b id="count">04</b></div>
+<div class="controls">
+<button aria-label="Afastar" title="Afastar" id="minus">−</button>
+<button aria-label="Aproximar" title="Aproximar" id="plus">+</button>
+<button aria-label="Restaurar vista" title="Restaurar vista" id="reset">↺</button>
+<button id="play" aria-label="Pausar">Ⅱ</button>
+</div>
+<span class="hint">Arraste para girar</span>
+</div>
+<div class="track">
+<div id="steps" aria-label="Cenas"><button>01 <span>Geometria</span></button><button>02 <span>Aresta</span></button><button>03 <span>Em corte</span></button></div>
+<div id="flutes" aria-label="Número de canais"><small>CANAIS</small><button>2</button><button>3</button><button aria-pressed="true">4</button></div>
+</div>
+</section>
+<section id="fabricacao">
+<div class="making-copy">
+<small>TSM TOOLS　 /　 PROCESSO ILUSTRATIVO</small>
+<h2>Como nasce <em>uma fresa?</em></h2>
+<h3 id="phase"></h3><p id="explain"></p>
+</div>
+<div id="machine"><img src="assets/tsm-fabricacao-ferramentas.webp" alt="Fabricação de ferramentas"></div>
+<div class="sequence"><div id="stages" aria-label="Etapas de fabricação"></div><button id="run" class="pause"></button></div>
+</section>
+<section id="servicos">
+<div><small>01　 /　 SERVIÇOS</small><h2>Qual é o seu desafio?</h2>
+<div id="services"></div></div>
+<figure><img id="process" src="assets/tsm-projeto-ferramentas.webp" loading="lazy" alt=""><figcaption id="caption"></figcaption>
+<a id="ask" href="#contato">Falar com a equipe ↗</a></figure>
+</section>
+<section id="quem-somos">
+<div class="compare">
+<img src="assets/tsm-about2.jpg" loading="lazy" alt="Rebolos na máquina de afiação">
+<img src="assets/tsm-about.jpg" loading="lazy" alt="Modelo digital de uma ferramenta de corte">
+<span>Projeto</span><span>Fabricação</span>
+<div aria-hidden="true">↔</div>
+<input type="range" min="0" max="100" value="42" aria-label="Comparar projeto e fabricação">
+</div>
+<div><small>02　 /　 QUEM SOMOS</small>
+<h2>A nossa maior inspiração é a inovação.</h2>
+<p>A TSM Tools nasceu de uma trajetória de mais de 25 anos em usinagem. Trabalhamos com indústrias como a automotiva, a aeroespacial e a de petróleo e gás, onde uma pequena diferença na geometria da ferramenta pode mudar o acabamento da peça.</p>
+<p>Em 2024, adotamos uma nova identidade. TSM significa <strong>Technology and Smart Manufacturing</strong>, ou Tecnologia e Manufatura Inteligente.</p>
+<p>Na prática, isso começa ouvindo quem opera a máquina. Nossa engenharia leva os desafios da produção para o projeto, acompanha a fabricação e avalia como recuperar a ferramenta depois do uso.</p>
+</div>
+</section>
+<section id="qualidade">
+<div class="quality-intro"><small>03　 /　 QUALIDADE</small>
+<h2>O que diferencia a nossa qualidade?</h2>
+<p>Do projeto à afiação, unimos tecnologia, formação da equipe e inspeção para atender às exigências de cada aplicação. Nossa política de qualidade orienta a melhoria dos processos e o uso responsável dos recursos.</p></div>
+<div class="quality-panel">
+<div><div id="pillars" aria-label="Pilares da qualidade"></div><button class="pause" id="rotate"></button></div>
+<div class="drawing"><img id="diagram" src="assets/qualidade-tecnologia.png" alt=""></div>
+<div class="detail"><small id="number"></small><h3 id="subject"></h3><p id="description"></p>
+<a href="assets/certificate-br043632.pdf">Certificado ISO 9001 · PDF ↗</a></div>
+</div>
+</section>
+<section id="grupo">
+<div><small>04　 /　 GRUPO TOOL SERVICES</small><h2>A ferramenta e o processo.</h2>
+<p>A TSM Tools desenvolve, fabrica e recondiciona ferramentas. A Tool Services acompanha seu uso na fábrica. A M3 Code conecta os dados da operação à gestão industrial.</p>
+<a class="primary" href="#contato">Fale com a TSM ↓</a></div>
+<img src="assets/tsm-equipe-industrial.webp" loading="lazy" alt="Equipe industrial da TSM Tools">
+</section>
+<section id="contato">
+<div><small>05　 /　 CONTATO</small><h2>Qual peça você precisa usinar?</h2>
+<p>Conte qual é o material, a operação e o resultado que você quer alcançar. Se já tiver um desenho da peça, envie junto na conversa.</p>
+<a class="primary" id="whatsapp" href="https://wa.me/5511999995295">Conversar no WhatsApp ↗</a>
+<a class="more" href="tel:+551239316700">(12) 3931-6700</a></div>
+<address><strong>TSM Tools</strong><br>Praça Rosa Maria Salvador de Oliveira, 11<br>Chácaras Reunidas · São José dos Campos, SP<br>CEP 12238-461<br>
+<a href="https://maps.app.goo.gl/CEdAwrmS5eZrs9oc9">Google Maps ↗</a>　<a href="https://ul.waze.com/ul?ll=-23.25153640%2C-45.93337310&amp;navigate=yes">Waze ↗</a></address>
+</section>
+</main>
+<footer>
+<div><a href="#inicio"><img src="assets/logo-tsmtools-white.png" alt="TSM Tools"></a>
+<p>TSM Tools Indústria e Comércio Ltda.<br>CNPJ 16.836.913/0001-82</p></div>
+<div><strong>Institucional</strong><a href="#quem-somos">Quem somos</a><a href="#qualidade">Política da qualidade</a><a href="#grupo">Grupo Tool Services</a><a href="#contato">Contato e localização</a></div>
+<div id="shortcuts"><strong>Serviços</strong></div>
+<div><strong>Documentos</strong><a href="assets/codigo-de-etica-e-conduta.pdf">Código de ética e conduta ↗</a><a href="assets/certificate-br043632.pdf">Certificado BR043632 ↗</a></div>
+<div class="bottom"><span>© TSM Tools · Grupo Tool Services</span><a href="#inicio">Voltar ao topo ↑</a></div>
+</footer>
+</body>
+</html>
